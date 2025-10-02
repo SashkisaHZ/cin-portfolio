@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Change 2 for conflict
+=======
+Change 1 for conflict
+>>>>>>> feature/conflict-demo
